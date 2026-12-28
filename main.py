@@ -59,6 +59,19 @@ def count_letters(letters):
     counts[i] = counts.get(i, 0) + 1
   return counts
 
+def can_build(word, counts):
+  """ Check if a word can be built with the available letters."""
+  word_counts = count_letters(word)
+  for key, value in word_counts.items():
+    if value > counts.get(key, 0):
+      return False
+  return True
+
+
+
+
+    
+
 
   
  
