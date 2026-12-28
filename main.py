@@ -21,6 +21,17 @@ def calculate_difference(target, guess):
   """ Calculate the difference between the target and the player's guess."""
   difference = abs(target - guess)
   return difference
+
+
+def calculate_numbers_score(target, guess):
+  """ Calculate the score for the numbers round. """
+  difference = calculate_difference(target, guess)
+  score = 100 - difference // 10
+  if score < 0:
+    score = 0
+  return score
+     
+
  
 
 
