@@ -28,9 +28,37 @@ def calculate_numbers_score(target, guess):
   difference = calculate_difference(target, guess)
   score = 100 - difference // 10
   if score < 0:
-    score = 0
+e enter v or c.")
+  return result
+          score = 0
   return score
-     
+
+
+def generate_letters():
+  """ Generate 10 random letters."""
+  v = "aeiyou"
+  c = "bcdfghjklmnpqrstvwxz"
+  result = []
+  while len(result) < 10:
+    choose = input("choose between v and c: ").lower()
+    if choose == "v":
+      letters = random.choice(v)
+      result.append(letters)
+    elif choose == "c":
+      letters = random.choice(c)
+      result.append(letters)
+    else:
+      print("Please enter v or c")
+    return result
+  
+
+
+  
+ 
+    
+      
+  
+  
 
  
 
