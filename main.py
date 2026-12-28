@@ -15,6 +15,12 @@ def generate_numbers():
     number = random.choice(n)
     result.append(number)
   return result
+
+
+def calculate_difference(target, guess):
+  """ Calculate the difference between the target and the player's guess."""
+  difference = abs(target - guess)
+  return difference
  
 
 
