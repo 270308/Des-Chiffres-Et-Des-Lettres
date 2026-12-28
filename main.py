@@ -50,7 +50,14 @@ def generate_letters():
     else:
       print("Please enter v or c")
     return result
-  
+
+
+def count_letters(letters):
+  """count how many times each letter appears."""
+  counts = {}
+  for i in letters:
+    counts[i] = counts.get(i, 0) + 1
+  return counts
 
 
   
