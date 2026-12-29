@@ -104,7 +104,7 @@ def validate_player_word(letters, words, word):
         print("This word does not exist in the English dictionary.")
         return False
 
-    elif can_build(word, counts):
+    elif not can_build(word, counts):
         print("You cannot build this word with the available letters.")
         return False
 
