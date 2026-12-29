@@ -157,6 +157,9 @@ def main():
     print("Available letters:", letters)
 
     words = load_words()
+    if len(words) == 0:
+        print("No words available")
+        return
 
     player_word = input("Enter your word: ").lower().strip()
 
