@@ -104,7 +104,7 @@ def validate_player_word(letters, words, word):
         print("This word does not exist in the English dictionary.")
         return False
 
-    elif can_build(word, counts) == False:
+    elif can_build(word, counts):
         print("You cannot build this word with the available letters.")
         return False
 
@@ -171,7 +171,7 @@ def main():
     print("Longest word:", longest_word)
     print("Length:", len(longest_word))
 
-    if valid == True:
+    if valid:
         score = calculate_letters_score(longest_word, player_word)
     else:
         score = 0
