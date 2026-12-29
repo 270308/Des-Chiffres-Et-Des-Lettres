@@ -88,7 +88,8 @@ def load_words():
         file = open("words.txt", "r", encoding="utf-8")
         for line in file:
             word = line.strip().lower()
-            words.add(word)
+            if word != "":
+                words.add(word)
         file.close()
     except FileNotFoundError:
         print("The file words.txt was not found.")
